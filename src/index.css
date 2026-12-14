@@ -14,7 +14,19 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-family: var(--sans);
+  /* theme colors */
+  --paper: #F1E7D8;
+  --yellow: #916F47;
+  --red: #661C1E;
+  --blue: #15394A;
+  --black: #0E1318;
 
+  --bg-dark: url("assets/Dark BG Pattern.png");
+  --bg-paper: url("assets/Paper BG Pattern.png")
+
+}
+
+.light-theme{
   /* theme colors */
   --paper: #F1E7D8;
   --yellow: #916F47;
@@ -25,6 +37,19 @@
   --bg-dark: url("assets/Dark BG Pattern.png");
   --bg-paper: url("assets/Paper BG Pattern.png")
 }
+
+.dark-theme{
+  /* theme colors */
+  --paper: #F1E7D8;
+  --yellow: #00ff15;
+  --red: #2b00e9;
+  --blue: #f814ac;
+  --black: #0E1318;
+
+  --bg-dark: url("assets/Dark BG Pattern.png");
+  --bg-paper: url("assets/Paper BG Pattern.png")
+}
+
 
 
 * {

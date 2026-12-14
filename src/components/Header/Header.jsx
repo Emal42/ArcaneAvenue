@@ -2,7 +2,7 @@ import "./Header.css"
 import { NavLink } from "react-router"
 import Logo from "../../assets/Logo.png";
 import Star from "../../assets/Star.png";
-
+import ThemeToggle from "../ThemeToggle/ThemeToggle.jsx";
 export default function Header() {
 
     return (
@@ -27,6 +27,8 @@ export default function Header() {
                         <NavLink to="auth" className="header-btn">ACCOUNT</NavLink>
                         <NavLink to="wishlist" className="header-btn">WISHILIST</NavLink>
                         <button className="header-btn">WISHILIST</button>
+                        <ThemeToggle />
+
                     </nav>
 
                     <form className="search-form">
